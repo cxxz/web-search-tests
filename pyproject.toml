@@ -1,0 +1,25 @@
+[project]
+name = "websearch-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "brightdata-sdk",
+    "httpx>=0.28.1",
+    "numpy>=2.4.1",
+    "openai>=2.15.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pdfplumber>=0.11.9",
+    "pypdf>=6.6.0",
+    "python-docx>=1.2.0",
+    "python-pptx>=1.0.2",
+    "regex>=2026.1.15",
+    "reportlab>=4.4.9",
+]
+
+[dependency-groups]
+dev = [
+    "brightdata-sdk>=2.1.1",
+]
